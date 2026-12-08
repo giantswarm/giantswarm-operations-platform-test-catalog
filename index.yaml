@@ -1381,6 +1381,33 @@ entries:
         - name: Support
           url: https://github.com/giantswarm/backstage/issues
       io.giantswarm.application.logo: https://s.giantswarm.io/app-icons/backstage/1/logo.svg
+      io.giantswarm.application.metadata: https://giantswarm.github.io/giantswarm-operations-platform-test-catalog/backstage-3.58.3-rfa347dbct20261208111756h95d27fe.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/backstage/refs/tags/v3.58.3-rfa347dbct20261208111756h95d27fe/README.md
+      io.giantswarm.application.team: honeybadger
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/backstage/refs/tags/v3.58.3-rfa347dbct20261208111756h95d27fe/helm/backstage/values.schema.json
+    apiVersion: v2
+    appVersion: 3.58.3-rfa347dbct20261208111756h95d27fe
+    created: "2026-12-08T11:40:59.059966918Z"
+    dependencies:
+    - name: common
+      repository: oci://registry-1.docker.io/bitnamicharts
+      tags:
+      - bitnami-common
+      version: 2.41.0
+    description: Backstage app provided by Giant Swarm
+    digest: 0b60e59889d781a555ea3e704a17190e290ec51a6bf0c15fcfd79de5071586cf
+    home: https://github.com/giantswarm/backstage
+    icon: https://s.giantswarm.io/app-icons/backstage/1/icon.svg
+    name: backstage
+    urls:
+    - https://giantswarm.github.io/giantswarm-operations-platform-test-catalog/backstage-3.58.3-rfa347dbct20261208111756h95d27fe.tgz
+    version: 3.58.3-rfa347dbct20261208111756h95d27fe
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/backstage/issues
+      io.giantswarm.application.logo: https://s.giantswarm.io/app-icons/backstage/1/logo.svg
       io.giantswarm.application.metadata: https://giantswarm.github.io/giantswarm-operations-platform-test-catalog/backstage-3.58.3-rfa347dbct20261207211754hb644075.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/backstage/refs/tags/v3.58.3-rfa347dbct20261207211754hb644075/README.md
       io.giantswarm.application.team: honeybadger
@@ -62426,4 +62453,4 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-operations-platform-test-catalog/web-assets-app-0.40.0-rc.1.tgz
     version: 0.40.0-rc.1
-generated: "2026-12-08T11:28:35.854754443Z"
+generated: "2026-12-08T11:40:59.053899247Z"
